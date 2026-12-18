@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="add_widget">Add widget</string>
-    <string name="app_name">Limit Widget Local</string>
+    <string name="app_name">Codex Limit Widget</string>
     <string name="app_title">Limit Widget Local</string>
     <string name="checking">Checking source…</string>
     <string name="computer_snapshot">Snapshot from your computer</string>

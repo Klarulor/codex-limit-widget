@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds on the user's own computer. Do not upload the output as a release.
+# Builds on the user's own computer. Include the official release notices for distribution.
 set -euo pipefail
 umask 077
 root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
@@ -24,6 +24,13 @@ printf '%s  %s\n' "$apktool_sha" "$APKTOOL_JAR" | sha256sum --check --status || 
 }
 cp -R "$root/android" "$tmp/android"
 mkdir -p "$tmp/framework" "$tmp/android/lib/arm64-v8a"
+if [[ -n "${NOTICE_ARCHIVE:-}" ]]; then
+    printf '%s  %s\n' '83116b388b1a8edeef4e085cf718df2a33b0ee4fd8744057ae41947f9ebfb571' "$NOTICE_ARCHIVE" | sha256sum --check --status || {
+        echo 'Release notices archive checksum mismatch.' >&2
+        exit 1
+    }
+    cp -- "$NOTICE_ARCHIVE" "$tmp/android/assets/licenses/Third-Party-Notices.zip"
+fi
 if [[ -n "${CODEX_ARCHIVE:-}" ]]; then
     cp -- "$CODEX_ARCHIVE" "$tmp/codex.tar.gz"
 else

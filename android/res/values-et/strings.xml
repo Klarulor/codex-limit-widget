@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="add_widget">Lisa vidin</string>
-    <string name="app_name">Limit Widget Local</string>
+    <string name="app_name">Codex Limit Widget</string>
     <string name="app_title">Limit Widget Local</string>
     <string name="checking">Kontrollin allikat…</string>
     <string name="computer_snapshot">Hetkeseis arvutist</string>

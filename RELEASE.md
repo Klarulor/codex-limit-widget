@@ -1,5 +1,11 @@
-# Experimental public preview
+# Experimental beta.11
 
-This source-only pre-release makes the on-device sign-in edition publicly reviewable. The included build recipe creates an APK on your own computer using a checksum-pinned download from the official Codex release. Do not redistribute that generated APK as part of this source-only release.
+- Android package: `ee.klarulor.codexlimitwidget`, version code 12.
+- ARM64, Android 8 or later. Installs alongside the old beta.10 local package.
+- OpenAI account sign-in stays on the device; no separate server is needed.
+- The [GitHub release](https://github.com/Klarulor/codex-limit-widget/releases/tag/v1.0.0-beta.11-local)
+  contains a signed APK, SHA-256 checksums, and the notice/source archive.
+- Real-device sign-in on the release artifact has not been tested.
 
-Package: `ee.klarulor.allowance.tablet`. Version: `1.0.0-beta.10-local`. Requirements and signing instructions are in [README.md](README.md).
+See [README.md](README.md) to build your own APK and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled components.
