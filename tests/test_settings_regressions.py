@@ -38,6 +38,7 @@ class SettingsRegressions(unittest.TestCase):
 
     def test_setup_order_and_localizations(self):
         s = (ROOT / "ui-src/ee/klarulor/allowance/SettingsUi.java").read_text()
+        self.assertIn("getResourcePackageName(0x7f050023)", s)
         self.assertLess(s.index('step(guide, 1,'), s.index('step(guide, 2,'))
         self.assertLess(s.index('step(guide, 2,'), s.index('step(guide, 3,'))
         self.assertIn("SettingsUi;->apply", (SMALI / "Main.smali").read_text())

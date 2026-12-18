@@ -49,7 +49,7 @@ final class SettingsUi {
     }
 
     private String s(String name) {
-        int id = a.getResources().getIdentifier(name, "string", a.getPackageName());
+        int id = a.getResources().getIdentifier(name, "string", a.getResources().getResourcePackageName(0x7f050023));
         return id == 0 ? "" : a.getString(id);
     }
 

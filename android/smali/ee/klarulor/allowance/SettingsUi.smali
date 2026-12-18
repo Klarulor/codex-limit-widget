@@ -1585,7 +1585,13 @@
 
     iget-object v1, p0, Lee/klarulor/allowance/SettingsUi;->a:Lee/klarulor/allowance/Main;
 
-    invoke-virtual {v1}, Lee/klarulor/allowance/Main;->getPackageName()Ljava/lang/String;
+    invoke-virtual {v1}, Lee/klarulor/allowance/Main;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const v2, 0x7f050023
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getResourcePackageName(I)Ljava/lang/String;
 
     move-result-object v1
 
