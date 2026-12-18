@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tagline">Vaata limiite ühe pilguga. Serverit pole vaja.</string>
+    <string name="ui_get_started">Kiirseadistus</string>
+    <string name="ui_sign_in">Logi Codexisse sisse</string>
+    <string name="ui_sign_in_detail">Ühenda konto ametlikul OpenAI lehel. Seda tuleb teha üks kord.</string>
+    <string name="ui_refresh_detail">Pärast sisselogimist vajuta nuppu, et laadida värsked limiidid.</string>
+    <string name="ui_interval_detail">Vali värskendussagedus. Alla 15 minuti intervall toimib avatud rakenduses või kiirsünkroonimisega.</string>
+    <string name="ui_no_runtime">Kohalik Codex pole selles seadmes saadaval. Kasuta serverit või impordi andmed.</string>
+    <string name="ui_advanced">Lisavalikud</string>
+    <string name="ui_advanced_action">Server, kiirsünkroonimine ja import</string>
+</resources>

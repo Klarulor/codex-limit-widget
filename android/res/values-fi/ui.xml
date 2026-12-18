@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tagline">Katso käyttörajat yhdellä silmäyksellä. Et tarvitse palvelinta.</string>
+    <string name="ui_get_started">Pika-asetukset</string>
+    <string name="ui_sign_in">Kirjaudu Codexiin</string>
+    <string name="ui_sign_in_detail">Yhdistä tili OpenAI:n virallisella sivulla. Tämä tehdään vain kerran.</string>
+    <string name="ui_refresh_detail">Paina painiketta kirjautumisen jälkeen, niin näet ajantasaiset rajat.</string>
+    <string name="ui_interval_detail">Valitse päivitysväli. Alle 15 min toimii sovelluksen ollessa auki tai nopealla synkronoinnilla.</string>
+    <string name="ui_no_runtime">Paikallinen Codex ei toimi tällä laitteella. Käytä palvelinta tai tuo tiedot.</string>
+    <string name="ui_advanced">Lisäasetukset</string>
+    <string name="ui_advanced_action">Palvelin, nopea synkronointi ja tuonti</string>
+</resources>

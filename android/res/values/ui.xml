@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tagline">See your usage at a glance. No server needed.</string>
+    <string name="ui_get_started">Quick setup</string>
+    <string name="ui_sign_in">Sign in to Codex</string>
+    <string name="ui_sign_in_detail">Connect your account once on the official OpenAI page.</string>
+    <string name="ui_refresh_detail">Use this to get the latest limits after signing in.</string>
+    <string name="ui_interval_detail">Choose how often to sync. Intervals under 15 min run while the app is open, or with fast sync enabled.</string>
+    <string name="ui_no_runtime">This version cannot run local Codex on this device. You can use a server or import a snapshot.</string>
+    <string name="ui_advanced">Advanced</string>
+    <string name="ui_advanced_action">Server, fast sync and manual import</string>
+</resources>

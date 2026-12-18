@@ -2303,6 +2303,8 @@
     .line 449
     iput-object v0, p0, Lee/klarulor/allowance/Main;->box:Landroid/widget/LinearLayout;
 
+    invoke-static {p0, v0}, Lee/klarulor/allowance/SettingsUi;->apply(Lee/klarulor/allowance/Main;Landroid/widget/LinearLayout;)V
+
     .line 450
     return-void
 .end method

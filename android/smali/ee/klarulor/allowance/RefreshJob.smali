@@ -405,7 +405,22 @@
 
     move-result-object p0
 
+    :try_start_schedule
     invoke-virtual {v0, p0}, Landroid/app/job/JobScheduler;->schedule(Landroid/app/job/JobInfo;)I
+    :try_end_schedule
+    .catch Ljava/lang/IllegalStateException; {:try_start_schedule .. :try_end_schedule} :catch_schedule
+    .catch Ljava/lang/SecurityException; {:try_start_schedule .. :try_end_schedule} :catch_schedule
+
+    return-void
+
+    :catch_schedule
+    move-exception v1
+
+    const-string v2, "CodexLimitWidget"
+
+    const-string v3, "Background refresh not scheduled; manual refresh remains available"
+
+    invoke-static {v2, v3, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     .line 18
     return-void

@@ -1,5 +1,5 @@
 version: 2.11.1
-apkFileName: Codex-Limit-Widget-1.0.0-beta.11-local.apk
+apkFileName: Codex-Limit-Widget-1.0.0-beta.12-local.apk
 isFrameworkApk: false
 usesFramework:
   ids:
@@ -10,10 +10,10 @@ sdkInfo:
   targetSdkVersion: 35
 packageInfo:
   forcedPackageId: 127
-  renameManifestPackage: ee.klarulor.codexlimitwidget
+  renameManifestPackage: ee.klarulor.codexlimitwidget.next
 versionInfo:
-  versionCode: 12
-  versionName: 1.0.0-beta.11-local
+  versionCode: 13
+  versionName: 1.0.0-beta.12-local
 sharedLibrary: false
 sparseResources: false
 compactEntries: false

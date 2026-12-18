@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_tagline">Ліміти під рукою. Сервер не потрібен.</string>
+    <string name="ui_get_started">Швидке налаштування</string>
+    <string name="ui_sign_in">Увійди в Codex</string>
+    <string name="ui_sign_in_detail">Під’єднай акаунт на офіційній сторінці OpenAI. Це потрібно зробити лише раз.</string>
+    <string name="ui_refresh_detail">Після входу натисни кнопку, щоб отримати поточні ліміти.</string>
+    <string name="ui_interval_detail">Обери частоту. Інтервали менше 15 хв діють у відкритому застосунку або зі швидкою синхронізацією.</string>
+    <string name="ui_no_runtime">Локальний Codex недоступний на цьому пристрої. Можна під’єднати сервер або імпортувати дані.</string>
+    <string name="ui_advanced">Додатково</string>
+    <string name="ui_advanced_action">Сервер, швидка синхронізація та імпорт</string>
+</resources>

@@ -272,6 +272,11 @@
     goto :goto_0
 
     :cond_0
+    # The launcher can reuse a RemoteViews root previously made invisible.
+    const/4 v8, 0x0
+
+    invoke-virtual {v4, v7, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+
     invoke-virtual {v4, v7, v5}, Landroid/widget/RemoteViews;->setImageViewResource(II)V
 
     .line 57
