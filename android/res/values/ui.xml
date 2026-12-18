@@ -14,4 +14,16 @@
     <string name="ui_bar_horizontal">Side by side</string>
     <string name="ui_bar_vertical">Stacked</string>
     <string name="ui_bar_hint">Choose whether the 5-hour and weekly bars sit side by side or one above the other.</string>
+    <string name="ui_background">Background</string>
+    <string name="ui_background_auto">System color</string>
+    <string name="ui_background_hint">If you chose No background, color and opacity will apply when you select a shape again.</string>
+    <string name="ui_background_preview">Widget preview</string>
+    <string name="ui_hex_color">HEX color</string>
+    <string name="ui_hue">Hue</string>
+    <string name="ui_saturation">Saturation</string>
+    <string name="ui_value">Brightness</string>
+    <string name="ui_opacity">Opacity</string>
+    <string name="ui_background_reset">Reset</string>
+    <string name="ui_background_apply">Apply</string>
+    <string name="ui_hex_error">Enter a color like #42638C</string>
 </resources>

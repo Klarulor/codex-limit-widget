@@ -14,4 +14,16 @@
     <string name="ui_bar_horizontal">Рядом</string>
     <string name="ui_bar_vertical">Одна под другой</string>
     <string name="ui_bar_hint">Полосы пятичасового и недельного лимитов можно поставить рядом или друг под другом.</string>
+    <string name="ui_background">Фон</string>
+    <string name="ui_background_auto">Цвет темы</string>
+    <string name="ui_background_hint">Если выбрано «Без фона», цвет и прозрачность применятся, когда снова выберешь форму.</string>
+    <string name="ui_background_preview">Предпросмотр виджета</string>
+    <string name="ui_hex_color">Цвет HEX</string>
+    <string name="ui_hue">Тон</string>
+    <string name="ui_saturation">Насыщенность</string>
+    <string name="ui_value">Яркость</string>
+    <string name="ui_opacity">Непрозрачность</string>
+    <string name="ui_background_reset">Сбросить</string>
+    <string name="ui_background_apply">Применить</string>
+    <string name="ui_hex_error">Введи цвет вроде #42638C</string>
 </resources>

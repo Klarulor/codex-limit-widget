@@ -14,4 +14,16 @@
     <string name="ui_bar_horizontal">Поруч</string>
     <string name="ui_bar_vertical">Одна під одною</string>
     <string name="ui_bar_hint">Смуги п’ятигодинного й тижневого лімітів можна розмістити поруч або одну під одною.</string>
+    <string name="ui_background">Тло</string>
+    <string name="ui_background_auto">Колір теми</string>
+    <string name="ui_background_hint">Якщо вибрано «Без тла», колір і прозорість застосуються після вибору форми.</string>
+    <string name="ui_background_preview">Попередній перегляд</string>
+    <string name="ui_hex_color">Колір HEX</string>
+    <string name="ui_hue">Тон</string>
+    <string name="ui_saturation">Насиченість</string>
+    <string name="ui_value">Яскравість</string>
+    <string name="ui_opacity">Непрозорість</string>
+    <string name="ui_background_reset">Скинути</string>
+    <string name="ui_background_apply">Застосувати</string>
+    <string name="ui_hex_error">Введи колір на зразок #42638C</string>
 </resources>

@@ -320,6 +320,12 @@
 
     .line 57
     :goto_0
+    move/from16 v8, p2
+
+    move/from16 v9, p3
+
+    invoke-static {v0, v4, v5, v8, v9}, Lee/klarulor/allowance/WidgetBackground;->paint(Landroid/content/Context;Landroid/widget/RemoteViews;IFF)V
+
     const/4 v12, 0x1
 
     if-nez v2, :cond_1

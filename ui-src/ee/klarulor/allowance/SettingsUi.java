@@ -263,6 +263,9 @@ final class SettingsUi {
             section(body, "widget_appearance", 22);
             LinearLayout looks = card(body);
             barLayout(looks);
+            Button background = new Button(a);
+            BackgroundSettings.bind(a, background);
+            button(looks, background, false, 8);
             for (Button v : appearance) button(looks, v, false, 5);
         }
         if (!general.isEmpty() || a.localLogout != null) {

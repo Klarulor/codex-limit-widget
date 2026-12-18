@@ -14,4 +14,16 @@
     <string name="ui_bar_horizontal">Vierekkäin</string>
     <string name="ui_bar_vertical">Päällekkäin</string>
     <string name="ui_bar_hint">Valitse, näkyvätkö viiden tunnin ja viikon käyttörajat vierekkäin vai allekkain.</string>
+    <string name="ui_background">Tausta</string>
+    <string name="ui_background_auto">Teeman väri</string>
+    <string name="ui_background_hint">Jos tausta on piilotettu, väri ja läpinäkyvyys tulevat käyttöön, kun valitset muodon.</string>
+    <string name="ui_background_preview">Widgetin esikatselu</string>
+    <string name="ui_hex_color">HEX-väri</string>
+    <string name="ui_hue">Sävy</string>
+    <string name="ui_saturation">Kylläisyys</string>
+    <string name="ui_value">Kirkkaus</string>
+    <string name="ui_opacity">Peittävyys</string>
+    <string name="ui_background_reset">Palauta</string>
+    <string name="ui_background_apply">Käytä</string>
+    <string name="ui_hex_error">Anna väri, esimerkiksi #42638C</string>
 </resources>

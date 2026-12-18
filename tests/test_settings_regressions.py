@@ -67,5 +67,16 @@ class SettingsRegressions(unittest.TestCase):
         self.assertIn("Widget.show(a);", ui)
 
 
+    def test_widget_background_pass_preserves_invisible_shape_and_separate_ink(self):
+        code = (SMALI / "Widget.smali").read_text()
+        self.assertIn("WidgetBackground;->paint", code)
+        s = (ROOT / "ui-src/ee/klarulor/allowance/WidgetBackground.java").read_text()
+        self.assertIn("if (shape != 0)", s)
+        self.assertIn("drawable.setAlpha(alpha)", s)
+        self.assertIn("widget.setImageViewBitmap(BACKGROUND, image)", s)
+        self.assertIn("widget.setTextColor", s)
+        self.assertNotIn("setViewAlpha", s)
+
+
 if __name__ == "__main__":
     unittest.main()

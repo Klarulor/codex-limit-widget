@@ -14,4 +14,16 @@
     <string name="ui_bar_horizontal">Kõrvuti</string>
     <string name="ui_bar_vertical">Üksteise all</string>
     <string name="ui_bar_hint">Pane viie tunni ja nädala limiidi ribad kõrvuti või üksteise alla.</string>
+    <string name="ui_background">Taust</string>
+    <string name="ui_background_auto">Teema värv</string>
+    <string name="ui_background_hint">Kui taust on peidetud, rakenduvad värv ja läbipaistvus pärast kujundi valimist.</string>
+    <string name="ui_background_preview">Vidina eelvaade</string>
+    <string name="ui_hex_color">HEX-värv</string>
+    <string name="ui_hue">Värvitoon</string>
+    <string name="ui_saturation">Küllastus</string>
+    <string name="ui_value">Heledus</string>
+    <string name="ui_opacity">Läbipaistmatus</string>
+    <string name="ui_background_reset">Lähtesta</string>
+    <string name="ui_background_apply">Rakenda</string>
+    <string name="ui_hex_error">Sisesta värv, näiteks #42638C</string>
 </resources>

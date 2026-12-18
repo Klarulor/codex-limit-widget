@@ -219,7 +219,7 @@
 .method static synthetic access$2(Lee/klarulor/allowance/SettingsUi;Landroid/view/View;IIIIIIII)V
     .locals 0
 
-    .line 311
+    .line 314
     invoke-direct/range {p0 .. p9}, Lee/klarulor/allowance/SettingsUi;->sizeChanged(Landroid/view/View;IIIIIIII)V
 
     return-void
@@ -228,7 +228,7 @@
 .method static synthetic access$3(Lee/klarulor/allowance/SettingsUi;Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
     .locals 0
 
-    .line 299
+    .line 302
     invoke-direct {p0, p1, p2}, Lee/klarulor/allowance/SettingsUi;->insets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
 
     move-result-object p0
@@ -754,12 +754,14 @@
 
     const/4 v1, 0x5
 
-    const/16 v2, 0x16
+    const/16 v2, 0x8
+
+    const/16 v3, 0x16
 
     if-nez v0, :cond_a
 
     .line 263
-    invoke-direct {v8, v11, v13, v2}, Lee/klarulor/allowance/SettingsUi;->section(Landroid/widget/LinearLayout;Ljava/lang/String;I)V
+    invoke-direct {v8, v11, v13, v3}, Lee/klarulor/allowance/SettingsUi;->section(Landroid/widget/LinearLayout;Ljava/lang/String;I)V
 
     .line 264
     invoke-direct {v8, v11}, Lee/klarulor/allowance/SettingsUi;->card(Landroid/widget/LinearLayout;)Landroid/widget/LinearLayout;
@@ -770,33 +772,48 @@
     invoke-direct {v8, v0}, Lee/klarulor/allowance/SettingsUi;->barLayout(Landroid/widget/LinearLayout;)V
 
     .line 266
+    new-instance v4, Landroid/widget/Button;
+
+    iget-object v5, v8, Lee/klarulor/allowance/SettingsUi;->a:Lee/klarulor/allowance/Main;
+
+    invoke-direct {v4, v5}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
+
+    .line 267
+    iget-object v5, v8, Lee/klarulor/allowance/SettingsUi;->a:Lee/klarulor/allowance/Main;
+
+    invoke-static {v5, v4}, Lee/klarulor/allowance/BackgroundSettings;->bind(Lee/klarulor/allowance/Main;Landroid/widget/Button;)V
+
+    const/4 v5, 0x0
+
+    .line 268
+    invoke-direct {v8, v0, v4, v5, v2}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
+
+    .line 269
     invoke-virtual {v9}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v3
+    move-result-object v4
 
     :goto_6
-    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v6
 
-    if-nez v4, :cond_9
+    if-nez v6, :cond_9
 
     goto :goto_7
 
     :cond_9
-    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v6
 
-    check-cast v4, Landroid/widget/Button;
+    check-cast v6, Landroid/widget/Button;
 
-    const/4 v5, 0x0
-
-    invoke-direct {v8, v0, v4, v5, v1}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
+    invoke-direct {v8, v0, v6, v5, v1}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
 
     goto :goto_6
 
-    .line 268
+    .line 271
     :cond_a
     :goto_7
     invoke-virtual {v10}, Ljava/util/ArrayList;->isEmpty()Z
@@ -814,58 +831,58 @@
     goto :goto_8
 
     :cond_b
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
     goto :goto_a
 
-    .line 269
+    .line 272
     :cond_c
     :goto_8
-    invoke-direct {v8, v11, v15, v2}, Lee/klarulor/allowance/SettingsUi;->section(Landroid/widget/LinearLayout;Ljava/lang/String;I)V
+    invoke-direct {v8, v11, v15, v3}, Lee/klarulor/allowance/SettingsUi;->section(Landroid/widget/LinearLayout;Ljava/lang/String;I)V
 
-    .line 270
+    .line 273
     invoke-direct {v8, v11}, Lee/klarulor/allowance/SettingsUi;->card(Landroid/widget/LinearLayout;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
-    .line 271
+    .line 274
     invoke-virtual {v10}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v3
+    move-result-object v4
 
     :goto_9
-    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v4, :cond_14
+    if-nez v5, :cond_14
 
-    .line 272
-    iget-object v3, v8, Lee/klarulor/allowance/SettingsUi;->a:Lee/klarulor/allowance/Main;
+    .line 275
+    iget-object v4, v8, Lee/klarulor/allowance/SettingsUi;->a:Lee/klarulor/allowance/Main;
 
-    iget-object v3, v3, Lee/klarulor/allowance/Main;->localLogout:Landroid/widget/Button;
+    iget-object v4, v4, Lee/klarulor/allowance/Main;->localLogout:Landroid/widget/Button;
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    invoke-direct {v8, v0, v3, v4, v1}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
+    invoke-direct {v8, v0, v4, v5, v1}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
 
     :goto_a
     if-eqz v14, :cond_13
 
-    .line 276
+    .line 279
     const-string v0, "ui_advanced"
 
-    invoke-direct {v8, v11, v0, v2}, Lee/klarulor/allowance/SettingsUi;->section(Landroid/widget/LinearLayout;Ljava/lang/String;I)V
+    invoke-direct {v8, v11, v0, v3}, Lee/klarulor/allowance/SettingsUi;->section(Landroid/widget/LinearLayout;Ljava/lang/String;I)V
 
-    .line 277
+    .line 280
     invoke-direct {v8, v11}, Lee/klarulor/allowance/SettingsUi;->card(Landroid/widget/LinearLayout;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
-    .line 278
-    invoke-direct {v8, v0, v14, v4, v4}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
+    .line 281
+    invoke-direct {v8, v0, v14, v5, v5}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
 
-    .line 279
+    .line 282
     invoke-virtual {v14}, Landroid/widget/Button;->getText()Ljava/lang/CharSequence;
 
     move-result-object v1
@@ -876,7 +893,7 @@
 
     if-lez v1, :cond_d
 
-    .line 280
+    .line 283
     const-string v1, "ui_advanced_action"
 
     invoke-direct {v8, v1}, Lee/klarulor/allowance/SettingsUi;->s(Ljava/lang/String;)Ljava/lang/String;
@@ -885,7 +902,7 @@
 
     invoke-virtual {v14, v1}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 282
+    .line 285
     :cond_d
     new-instance v1, Ljava/util/ArrayList;
 
@@ -893,55 +910,53 @@
 
     const/4 v5, 0x0
 
-    .line 283
+    .line 286
     :goto_b
     invoke-virtual/range {v18 .. v18}, Landroid/widget/LinearLayout;->getChildCount()I
 
-    move-result v2
+    move-result v3
 
-    if-lt v5, v2, :cond_12
+    if-lt v5, v3, :cond_12
 
-    .line 284
+    .line 287
     invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v2
+    move-result-object v3
 
     :goto_c
-    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
-
-    const/16 v3, 0x8
 
     move-object/from16 v6, v18
 
     if-nez v1, :cond_e
 
-    .line 295
-    invoke-direct {v8, v0, v6, v3}, Lee/klarulor/allowance/SettingsUi;->add(Landroid/widget/LinearLayout;Landroid/view/View;I)V
+    .line 298
+    invoke-direct {v8, v0, v6, v2}, Lee/klarulor/allowance/SettingsUi;->add(Landroid/widget/LinearLayout;Landroid/view/View;I)V
 
     goto :goto_e
 
-    .line 284
+    .line 287
     :cond_e
-    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Landroid/view/View;
 
-    .line 285
+    .line 288
     instance-of v4, v1, Landroid/widget/Button;
 
     if-eqz v4, :cond_10
 
     check-cast v1, Landroid/widget/Button;
 
-    const/4 v3, 0x0
+    const/4 v4, 0x0
 
-    const/4 v4, 0x7
+    const/4 v7, 0x7
 
-    invoke-direct {v8, v6, v1, v3, v4}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
+    invoke-direct {v8, v6, v1, v4, v7}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
 
     :cond_f
     :goto_d
@@ -950,43 +965,43 @@
     goto :goto_c
 
     :cond_10
-    const/4 v4, 0x7
-
-    .line 286
-    instance-of v5, v1, Landroid/widget/EditText;
-
-    if-eqz v5, :cond_11
-
-    .line 287
-    check-cast v1, Landroid/widget/EditText;
-
-    .line 288
-    iget v5, v8, Lee/klarulor/allowance/SettingsUi;->text:I
-
-    invoke-virtual {v1, v5}, Landroid/widget/EditText;->setTextColor(I)V
+    const/4 v7, 0x7
 
     .line 289
-    iget v5, v8, Lee/klarulor/allowance/SettingsUi;->muted:I
+    instance-of v4, v1, Landroid/widget/EditText;
 
-    invoke-virtual {v1, v5}, Landroid/widget/EditText;->setHintTextColor(I)V
+    if-eqz v4, :cond_11
 
     .line 290
-    iget v5, v8, Lee/klarulor/allowance/SettingsUi;->raised:I
-
-    const/16 v7, 0xc
-
-    invoke-direct {v8, v5, v7}, Lee/klarulor/allowance/SettingsUi;->rounded(II)Landroid/graphics/drawable/GradientDrawable;
-
-    move-result-object v5
-
-    invoke-virtual {v1, v5}, Landroid/widget/EditText;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    const/high16 v5, 0x41400000    # 12.0f
+    check-cast v1, Landroid/widget/EditText;
 
     .line 291
-    invoke-direct {v8, v5}, Lee/klarulor/allowance/SettingsUi;->dp(F)I
+    iget v4, v8, Lee/klarulor/allowance/SettingsUi;->text:I
 
-    move-result v7
+    invoke-virtual {v1, v4}, Landroid/widget/EditText;->setTextColor(I)V
+
+    .line 292
+    iget v4, v8, Lee/klarulor/allowance/SettingsUi;->muted:I
+
+    invoke-virtual {v1, v4}, Landroid/widget/EditText;->setHintTextColor(I)V
+
+    .line 293
+    iget v4, v8, Lee/klarulor/allowance/SettingsUi;->raised:I
+
+    const/16 v5, 0xc
+
+    invoke-direct {v8, v4, v5}, Lee/klarulor/allowance/SettingsUi;->rounded(II)Landroid/graphics/drawable/GradientDrawable;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Landroid/widget/EditText;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    const/high16 v4, 0x41400000    # 12.0f
+
+    .line 294
+    invoke-direct {v8, v4}, Lee/klarulor/allowance/SettingsUi;->dp(F)I
+
+    move-result v5
 
     const/high16 v9, 0x41200000    # 10.0f
 
@@ -994,26 +1009,26 @@
 
     move-result v10
 
-    invoke-direct {v8, v5}, Lee/klarulor/allowance/SettingsUi;->dp(F)I
+    invoke-direct {v8, v4}, Lee/klarulor/allowance/SettingsUi;->dp(F)I
 
-    move-result v5
+    move-result v4
 
     invoke-direct {v8, v9}, Lee/klarulor/allowance/SettingsUi;->dp(F)I
 
     move-result v9
 
-    invoke-virtual {v1, v7, v10, v5, v9}, Landroid/widget/EditText;->setPadding(IIII)V
+    invoke-virtual {v1, v5, v10, v4, v9}, Landroid/widget/EditText;->setPadding(IIII)V
 
-    .line 292
-    invoke-direct {v8, v6, v1, v3}, Lee/klarulor/allowance/SettingsUi;->add(Landroid/widget/LinearLayout;Landroid/view/View;I)V
+    .line 295
+    invoke-direct {v8, v6, v1, v2}, Lee/klarulor/allowance/SettingsUi;->add(Landroid/widget/LinearLayout;Landroid/view/View;I)V
 
     goto :goto_d
 
-    .line 293
+    .line 296
     :cond_11
-    instance-of v3, v1, Landroid/widget/TextView;
+    instance-of v4, v1, Landroid/widget/TextView;
 
-    if-eqz v3, :cond_f
+    if-eqz v4, :cond_f
 
     check-cast v1, Landroid/widget/TextView;
 
@@ -1024,14 +1039,14 @@
     :cond_12
     move-object/from16 v6, v18
 
-    const/4 v4, 0x7
+    const/4 v7, 0x7
 
-    .line 283
+    .line 286
     invoke-virtual {v6, v5}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v5, v5, 0x1
 
@@ -1044,18 +1059,18 @@
     :cond_14
     move-object/from16 v6, v18
 
-    const/4 v4, 0x7
+    const/4 v7, 0x7
 
-    .line 271
-    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    .line 274
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v5
 
     check-cast v5, Landroid/widget/Button;
 
-    const/4 v7, 0x0
+    const/4 v9, 0x0
 
-    invoke-direct {v8, v0, v5, v7, v1}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
+    invoke-direct {v8, v0, v5, v9, v1}, Lee/klarulor/allowance/SettingsUi;->button(Landroid/widget/LinearLayout;Landroid/widget/Button;ZI)V
 
     goto/16 :goto_9
 
@@ -1064,24 +1079,24 @@
     return-void
 
     :cond_16
+    move v5, v11
+
     move-object v6, v13
 
     move-object v13, v7
 
-    move v7, v11
-
     .line 197
     invoke-virtual {v0, v3}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v7
 
     .line 198
-    instance-of v11, v5, Landroid/widget/Button;
+    instance-of v11, v7, Landroid/widget/Button;
 
     if-eqz v11, :cond_1b
 
     .line 199
-    move-object v11, v5
+    move-object v11, v7
 
     check-cast v11, Landroid/widget/Button;
 
@@ -1110,7 +1125,7 @@
     :cond_17
     const-string v13, "refresh_now"
 
-    invoke-direct {v8, v5, v13}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
+    invoke-direct {v8, v7, v13}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
 
     move-result v13
 
@@ -1126,11 +1141,11 @@
     :cond_18
     const-string v13, "settings_advanced"
 
-    invoke-direct {v8, v5, v13}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
+    invoke-direct {v8, v7, v13}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
 
-    move-result v5
+    move-result v7
 
-    if-eqz v5, :cond_19
+    if-eqz v7, :cond_19
 
     move-object v13, v6
 
@@ -1139,9 +1154,9 @@
     goto :goto_12
 
     :cond_19
-    const/4 v5, 0x1
+    const/4 v7, 0x1
 
-    if-ne v4, v5, :cond_1a
+    if-ne v4, v7, :cond_1a
 
     .line 203
     invoke-virtual {v9, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
@@ -1158,12 +1173,12 @@
     const/4 v11, 0x1
 
     .line 205
-    instance-of v2, v5, Landroid/widget/LinearLayout;
+    instance-of v2, v7, Landroid/widget/LinearLayout;
 
     if-eqz v2, :cond_1c
 
     .line 206
-    move-object v13, v5
+    move-object v13, v7
 
     check-cast v13, Landroid/widget/LinearLayout;
 
@@ -1171,7 +1186,7 @@
 
     .line 207
     :cond_1c
-    invoke-direct {v8, v5, v13}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
+    invoke-direct {v8, v7, v13}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
 
     move-result v2
 
@@ -1189,18 +1204,18 @@
 
     iget-object v2, v2, Lee/klarulor/allowance/Main;->localState:Landroid/widget/TextView;
 
-    if-eq v5, v2, :cond_1f
+    if-eq v7, v2, :cond_1f
 
     const-string v2, "local_title"
 
-    invoke-direct {v8, v5, v2}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
+    invoke-direct {v8, v7, v2}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
 
     move-result v2
 
     if-nez v2, :cond_1f
 
     .line 209
-    invoke-direct {v8, v5, v15}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
+    invoke-direct {v8, v7, v15}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
 
     move-result v2
 
@@ -1208,7 +1223,7 @@
 
     const-string v2, "settings_updates"
 
-    invoke-direct {v8, v5, v2}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
+    invoke-direct {v8, v7, v2}, Lee/klarulor/allowance/SettingsUi;->matches(Landroid/view/View;Ljava/lang/String;)Z
 
     move-result v2
 
@@ -1231,7 +1246,7 @@
     :goto_12
     add-int/lit8 v3, v3, 0x1
 
-    move v11, v7
+    move v11, v5
 
     const/4 v2, 0x0
 
@@ -1619,31 +1634,31 @@
 .method private insets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
     .locals 4
 
-    .line 300
+    .line 303
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v1, 0x1e
 
     if-lt v0, v1, :cond_0
 
-    .line 301
+    .line 304
     invoke-static {}, Landroid/view/WindowInsets$Type;->systemBars()I
 
     move-result v0
 
-    .line 302
+    .line 305
     invoke-static {}, Landroid/view/WindowInsets$Type;->displayCutout()I
 
     move-result v1
 
     or-int/2addr v0, v1
 
-    .line 301
+    .line 304
     invoke-virtual {p2, v0}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
 
     move-result-object v0
 
-    .line 303
+    .line 306
     iget v1, v0, Landroid/graphics/Insets;->left:I
 
     iget v2, v0, Landroid/graphics/Insets;->top:I
@@ -1656,7 +1671,7 @@
 
     goto :goto_0
 
-    .line 305
+    .line 308
     :cond_0
     invoke-virtual {p2}, Landroid/view/WindowInsets;->getSystemWindowInsetLeft()I
 
@@ -1666,7 +1681,7 @@
 
     move-result v1
 
-    .line 306
+    .line 309
     invoke-virtual {p2}, Landroid/view/WindowInsets;->getSystemWindowInsetRight()I
 
     move-result v2
@@ -1675,7 +1690,7 @@
 
     move-result v3
 
-    .line 305
+    .line 308
     invoke-virtual {p1, v0, v1, v2, v3}, Landroid/view/View;->setPadding(IIII)V
 
     :goto_0
@@ -1835,21 +1850,21 @@
 .method private sizeChanged(Landroid/view/View;IIIIIIII)V
     .locals 0
 
-    .line 313
+    .line 316
     move-object p3, p1
 
     check-cast p3, Landroid/widget/ScrollView;
 
     const/4 p5, 0x0
 
-    .line 314
+    .line 317
     invoke-virtual {p3, p5}, Landroid/widget/ScrollView;->getChildAt(I)Landroid/view/View;
 
     move-result-object p3
 
     check-cast p3, Landroid/widget/LinearLayout;
 
-    .line 315
+    .line 318
     invoke-virtual {p3, p5}, Landroid/widget/LinearLayout;->getChildAt(I)Landroid/view/View;
 
     move-result-object p3
@@ -1861,7 +1876,7 @@
     :cond_0
     sub-int/2addr p4, p2
 
-    .line 317
+    .line 320
     invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
 
     move-result p2
@@ -1883,7 +1898,7 @@
     :cond_1
     const p1, 0x44188000    # 610.0f
 
-    .line 319
+    .line 322
     invoke-direct {p0, p1}, Lee/klarulor/allowance/SettingsUi;->dp(F)I
 
     move-result p1
@@ -1892,7 +1907,7 @@
 
     move-result p1
 
-    .line 320
+    .line 323
     invoke-virtual {p3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object p2
@@ -1901,17 +1916,17 @@
 
     if-eq p2, p1, :cond_2
 
-    .line 321
+    .line 324
     invoke-virtual {p3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object p2
 
     check-cast p2, Landroid/widget/LinearLayout$LayoutParams;
 
-    .line 322
+    .line 325
     iput p1, p2, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    .line 323
+    .line 326
     invoke-virtual {p3, p2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     :cond_2
