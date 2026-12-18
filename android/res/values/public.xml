@@ -34,6 +34,8 @@
     <public type="layout" name="widget_strip" id="0x7f040003" />
     <public type="layout" name="widget_tall" id="0x7f040004" />
     <public type="layout" name="widget_wide" id="0x7f040005" />
+    <public type="layout" name="widget_compact_horizontal" id="0x7f040006" />
+    <public type="layout" name="widget_compact_vertical" id="0x7f040007" />
     <public type="string" name="add_widget" id="0x7f050000" />
     <public type="string" name="app_name" id="0x7f050001" />
     <public type="string" name="app_title" id="0x7f050002" />

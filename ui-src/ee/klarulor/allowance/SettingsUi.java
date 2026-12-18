@@ -1,5 +1,7 @@
 package ee.klarulor.allowance;
 
+import android.app.AlertDialog;
+import android.content.DialogInterface;
 import android.content.res.ColorStateList;
 import android.content.res.Configuration;
 import android.graphics.Color;
@@ -150,6 +152,38 @@ final class SettingsUi {
         add(parent, line, number == 1 ? 0 : 16);
     }
 
+    private int barLayoutMode() {
+        int value = Data.prefs(a).getInt(BarLayout.PREFERENCE, BarLayout.AUTO);
+        return value >= BarLayout.AUTO && value <= BarLayout.STACKED ? value : BarLayout.AUTO;
+    }
+
+    private void barLayout(LinearLayout parent) {
+        final Button control = new Button(a);
+        final String[] choices = {s("ui_bar_auto"), s("ui_bar_horizontal"), s("ui_bar_vertical")};
+        final String title = s("ui_bar_layout");
+        control.setText(title + " · " + choices[barLayoutMode()]);
+        control.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) {
+                new AlertDialog.Builder(a).setTitle(title)
+                        .setSingleChoiceItems(choices, barLayoutMode(), new DialogInterface.OnClickListener() {
+                            @Override public void onClick(DialogInterface dialog, int mode) {
+                                if (mode >= 0 && mode < choices.length) {
+                                    Data.prefs(a).edit().putInt(BarLayout.PREFERENCE, mode).apply();
+                                    control.setText(title + " · " + choices[mode]);
+                                    Widget.show(a);
+                                }
+                                dialog.dismiss();
+                            }
+                        })
+                        .setNegativeButton(android.R.string.cancel, null).show();
+            }
+        });
+        button(parent, control, false, 5);
+        TextView hint = words(s("ui_bar_hint"), 13, muted, false);
+        hint.setPadding(dp(6), 0, dp(6), 0);
+        add(parent, hint, 5);
+    }
+
     private void arrange(LinearLayout original) {
         ScrollView scroll = original.getParent() instanceof ScrollView
                 ? (ScrollView) original.getParent() : null;
@@ -228,6 +262,7 @@ final class SettingsUi {
         if (!appearance.isEmpty()) {
             section(body, "widget_appearance", 22);
             LinearLayout looks = card(body);
+            barLayout(looks);
             for (Button v : appearance) button(looks, v, false, 5);
         }
         if (!general.isEmpty() || a.localLogout != null) {

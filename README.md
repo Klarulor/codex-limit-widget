@@ -2,7 +2,7 @@
 
 Codex Limit Widget is an experimental Android home-screen widget for your Codex usage. It shows the remaining 5-hour and weekly allowances, their reset times, and reset credits when reported. Sign in on the device; there is no separate server to deploy.
 
-**This is an unofficial community project, not an OpenAI product.** The [experimental GitHub release](https://github.com/Klarulor/codex-limit-widget/releases/tag/v1.0.0-beta.12-local) provides a signed APK for ARM64 Android 8+. Grab the APK in **Assets**. This source tree contains recovered Android assembly (Smali), XML resources and the build script. The build downloads the pinned, unmodified [Codex App Server 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) directly from OpenAI's GitHub release and verifies both the archive and executable hashes before packaging it locally.
+**This is an unofficial community project, not an OpenAI product.** The [experimental GitHub release](https://github.com/Klarulor/codex-limit-widget/releases/tag/v1.0.0-beta.13-local) provides a signed APK for ARM64 Android 8+. Grab the APK in **Assets**. This source tree contains recovered Android assembly (Smali), XML resources and the build script. The build downloads the pinned, unmodified [Codex App Server 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) directly from OpenAI's GitHub release and verifies both the archive and executable hashes before packaging it locally.
 
 ## Build your own APK
 
@@ -19,19 +19,19 @@ export APKTOOL_JAR="$HOME/Downloads/apktool_2.11.1.jar"
 KEYSTORE="$HOME/limit-widget.p12" bash build-local.sh
 ```
 
-The result is `dist/Limit-Widget-Local.apk`. Set `NOTICE_ARCHIVE=/absolute/path/to/Codex-Limit-Widget-Third-Party-Notices.zip` to include the verified notice/source archive from the beta.11 or beta.12 release. Local signing keys are not the release signing key. Transfer it to your device and install it. Preserve your keystore for updates; don't upload it or its password. A build you sign yourself cannot update a copy with the same package name signed by a different key. Android will reject such an update. Don't uninstall a copy you want to keep. The script accepts `CODEX_ARCHIVE=/absolute/path/to/official.tar.gz` for an already-downloaded copy and performs the same checks.
+The result is `dist/Limit-Widget-Local.apk`. Set `NOTICE_ARCHIVE=/absolute/path/to/Codex-Limit-Widget-Third-Party-Notices.zip` to include the verified notice/source archive from the release. Local signing keys are not the release signing key. Transfer it to your device and install it. Preserve your keystore for updates; don't upload it or its password. A build you sign yourself cannot update a copy with the same package name signed by a different key. Android will reject such an update. Don't uninstall a copy you want to keep. The script accepts `CODEX_ARCHIVE=/absolute/path/to/official.tar.gz` for an already-downloaded copy and performs the same checks.
 
 ## Quick setup and widget
 
 1. Open Codex Limit Widget and select the account sign-in option.
 2. Follow the device-code instructions in your system browser at `https://auth.openai.com/codex/device`. Only enter your code on the official page. If device authorization is disabled for your account or workspace, follow the applicable account or administrator settings.
-3. Return to the app, tap **Refresh now**, then choose your **Refresh interval**. Intervals under 15 minutes work while the app is open or when optional fast sync is enabled. Add **Codex Limit Widget** via your launcher’s widget picker. The settings include shape, text sizing, and language. A dash means information wasn't reported, not zero. The widget cannot reset or extend an allowance.
+3. Return to the app, tap **Refresh now**, then choose your **Refresh interval**. Intervals under 15 minutes work while the app is open or when optional fast sync is enabled. Add **Codex Limit Widget** via your launcher’s widget picker. In **Widget appearance → Bar layout**, select Automatic, Side by side, or Stacked (5-hour above weekly). This does not change the background shape. In the smallest layouts, tap the widget itself to refresh. Larger layouts retain the dedicated refresh button. A dash means information wasn't reported, not zero. The widget cannot reset or extend an allowance.
 
 The integration uses the official [App Server auth and rate-limit methods](https://learn.chatgpt.com/docs/app-server#auth-endpoints). No ChatGPT passwords or API keys belong in the widget. Credentials stay in the app's private storage; app backup is disabled. See [Privacy](PRIVACY.md).
 
 ## Status and licenses
 
-The Android assembly was recovered from the project’s beta.10 test build. For beta.12, the APK signature, package, Android target, resource IDs and embedded upstream executable hash were checked. Sign-in was reported working in an earlier private build; sign-in on a real Android device with this exact release APK was not tested. No Google Play distribution is implied.
+The Android assembly was recovered from the project’s beta.10 test build. For beta.13, the APK signature, package, Android target, resource IDs and embedded upstream executable hash were checked. Sign-in was reported working in an earlier private build; sign-in on a real Android device with this exact release APK was not tested. No Google Play distribution is implied.
 
 Project-owned code is under [MIT](LICENSE). Upstream dependencies keep their own terms. See [third-party notices](THIRD_PARTY_NOTICES.md) and [security reporting](SECURITY.md). Codex, ChatGPT and OpenAI identify the services used, not this project's publisher.
 

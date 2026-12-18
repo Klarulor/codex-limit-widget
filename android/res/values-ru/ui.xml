@@ -9,4 +9,9 @@
     <string name="ui_no_runtime">Локальный Codex на этом устройстве недоступен. Можно подключить сервер или импортировать данные.</string>
     <string name="ui_advanced">Дополнительно</string>
     <string name="ui_advanced_action">Сервер, быстрая синхронизация и импорт</string>
+    <string name="ui_bar_layout">Расположение полос</string>
+    <string name="ui_bar_auto">Автоматически</string>
+    <string name="ui_bar_horizontal">Рядом</string>
+    <string name="ui_bar_vertical">Одна под другой</string>
+    <string name="ui_bar_hint">Полосы пятичасового и недельного лимитов можно поставить рядом или друг под другом.</string>
 </resources>

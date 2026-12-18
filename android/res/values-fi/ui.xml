@@ -9,4 +9,9 @@
     <string name="ui_no_runtime">Paikallinen Codex ei toimi tällä laitteella. Käytä palvelinta tai tuo tiedot.</string>
     <string name="ui_advanced">Lisäasetukset</string>
     <string name="ui_advanced_action">Palvelin, nopea synkronointi ja tuonti</string>
+    <string name="ui_bar_layout">Palkkien asettelu</string>
+    <string name="ui_bar_auto">Automaattinen</string>
+    <string name="ui_bar_horizontal">Vierekkäin</string>
+    <string name="ui_bar_vertical">Päällekkäin</string>
+    <string name="ui_bar_hint">Valitse, näkyvätkö viiden tunnin ja viikon käyttörajat vierekkäin vai allekkain.</string>
 </resources>

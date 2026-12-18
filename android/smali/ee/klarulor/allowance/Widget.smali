@@ -36,7 +36,7 @@
     sput-object v0, Lee/klarulor/allowance/Widget;->inFlight:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 28
-    const/4 v0, 0x6
+    const/16 v0, 0x8
 
     new-array v1, v0, [I
 
@@ -45,6 +45,8 @@
     sput-object v1, Lee/klarulor/allowance/Widget;->layouts:[I
 
     .line 29
+    const/4 v0, 0x6
+
     new-array v1, v0, [I
 
     fill-array-data v1, :array_1
@@ -68,6 +70,8 @@
         0x7f040000
         0x7f040005
         0x7f040004
+        0x7f040006
+        0x7f040007
     .end array-data
 
     :array_1
@@ -222,7 +226,7 @@
 .end method
 
 .method static render(Landroid/content/Context;Lorg/json/JSONObject;FF)Landroid/widget/RemoteViews;
-    .locals 20
+    .locals 21
 
     .line 52
     move-object/from16 v0, p0
@@ -232,6 +236,41 @@
     invoke-static/range {p2 .. p3}, Lee/klarulor/allowance/Adaptive;->choose(FF)I
 
     move-result v2
+
+    invoke-static {v0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v5
+
+    const-string v6, "bar_layout"
+
+    const/4 v7, 0x0
+
+    invoke-interface {v5, v6, v7}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v5
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    invoke-static {v5, v6, v7, v2}, Lee/klarulor/allowance/BarLayout;->choose(IFFI)I
+
+    move-result v2
+
+    # The tiny layouts have no separate refresh button: tap the widget itself.
+    const/4 v8, 0x6
+
+    if-lt v2, v8, :compact_tap_off
+
+    const/4 v8, 0x1
+
+    goto :compact_tap_set
+
+    :compact_tap_off
+    const/4 v8, 0x0
+
+    :compact_tap_set
+    move/from16 v20, v8
 
     .line 53
     invoke-static {v0}, Lee/klarulor/allowance/Language;->wrap(Landroid/content/Context;)Landroid/content/Context;
@@ -296,6 +335,10 @@
     if-nez v13, :cond_2
 
     if-eq v2, v12, :cond_2
+
+    const/4 v8, 0x6
+
+    if-ge v2, v8, :cond_2
 
     const/4 v14, 0x0
 
@@ -710,7 +753,11 @@
     move-result-object v2
 
     .line 80
-    if-eqz v13, :cond_15
+    move/from16 v5, v20
+
+    or-int v5, v5, v13
+
+    if-eqz v5, :cond_15
 
     invoke-static {v0}, Lee/klarulor/allowance/RefreshJob;->hasSource(Landroid/content/Context;)Z
 
@@ -726,7 +773,7 @@
     invoke-virtual {v4, v0, v2}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
 
     .line 81
-    if-nez v13, :cond_16
+    if-nez v5, :cond_16
 
     const v0, 0x7f050023
 

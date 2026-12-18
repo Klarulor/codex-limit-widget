@@ -9,4 +9,9 @@
     <string name="ui_no_runtime">This version cannot run local Codex on this device. You can use a server or import a snapshot.</string>
     <string name="ui_advanced">Advanced</string>
     <string name="ui_advanced_action">Server, fast sync and manual import</string>
+    <string name="ui_bar_layout">Bar layout</string>
+    <string name="ui_bar_auto">Automatic</string>
+    <string name="ui_bar_horizontal">Side by side</string>
+    <string name="ui_bar_vertical">Stacked</string>
+    <string name="ui_bar_hint">Choose whether the 5-hour and weekly bars sit side by side or one above the other.</string>
 </resources>

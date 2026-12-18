@@ -51,5 +51,21 @@ class SettingsRegressions(unittest.TestCase):
             self.assertTrue(all((e.text or "").strip() for e in root))
 
 
+    def test_compact_layouts_render_both_bars_and_preserve_order(self):
+        for direction in ("horizontal", "vertical"):
+            p = ANDROID / "res" / "layout" / f"widget_compact_{direction}.xml"
+            root = ET.parse(p).getroot()
+            body = root.find("LinearLayout")
+            self.assertEqual(body.attrib[NS + "orientation"], direction)
+            bars = [v.attrib[NS + "id"] for v in body.iter("ProgressBar")]
+            self.assertEqual(bars, ["@id/abar", "@id/bbar"])
+        code = (SMALI / "Widget.smali").read_text()
+        self.assertIn("BarLayout;->choose", code)
+        self.assertIn("or-int v5, v5, v13", code)
+        ui = (ROOT / "ui-src/ee/klarulor/allowance/SettingsUi.java").read_text()
+        self.assertIn("putInt(BarLayout.PREFERENCE, mode)", ui)
+        self.assertIn("Widget.show(a);", ui)
+
+
 if __name__ == "__main__":
     unittest.main()

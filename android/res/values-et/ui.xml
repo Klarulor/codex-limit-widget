@@ -9,4 +9,9 @@
     <string name="ui_no_runtime">Kohalik Codex pole selles seadmes saadaval. Kasuta serverit või impordi andmed.</string>
     <string name="ui_advanced">Lisavalikud</string>
     <string name="ui_advanced_action">Server, kiirsünkroonimine ja import</string>
+    <string name="ui_bar_layout">Ribade paigutus</string>
+    <string name="ui_bar_auto">Automaatne</string>
+    <string name="ui_bar_horizontal">Kõrvuti</string>
+    <string name="ui_bar_vertical">Üksteise all</string>
+    <string name="ui_bar_hint">Pane viie tunni ja nädala limiidi ribad kõrvuti või üksteise alla.</string>
 </resources>
