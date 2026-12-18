@@ -1,12 +1,9 @@
-# Experimental beta.14
+# Experimental beta.15
 
-- **Widget appearance → Background:** live preview, HEX color, hue, saturation,
-  brightness and 0–100% opacity.
-- Defaults to a lightly translucent theme-matched surface. Reset restores
-  the default; No background still hides the surface completely.
-- Opacity affects only the surface; text and progress bars remain opaque.
-  Custom surfaces receive contrasting text colors.
-- Updates beta.12 and beta.13 in place: application ID and signing certificate unchanged.
-- ARM64, Android 8+. OpenAI sign-in and the pinned upstream binary are unchanged.
+- Create named profiles with independent local Codex sessions and snapshots. No fixed profile count.
+- Per-widget assignment: follow active profile, pin a profile, or cycle by tapping the widget.
+- Compare selected accounts: stacked green 5-hour bars and purple weekly bars, or one segment per profile on each of two bars. Limits are not combined.
+- This build installs alongside beta.14 (separate app ID). Sign in to each profile in the new app.
+- ARM64, Android 8+. The pinned official Codex runtime and prior third-party notice/source archive are unchanged.
 
-Palette logic, layout regressions, APK structure and signing verified. Not yet tested on Samsung One UI.
+Signed APK, resource checks and structural regression tests verified. Sign-in to two real accounts and widget behavior on a Samsung launcher have not been tested.

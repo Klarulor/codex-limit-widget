@@ -2,7 +2,7 @@
 
 Codex Limit Widget is an experimental Android home-screen widget for your Codex usage. It shows the remaining 5-hour and weekly allowances, their reset times, and reset credits when reported. Sign in on the device; there is no separate server to deploy.
 
-**This is an unofficial community project, not an OpenAI product.** The [experimental GitHub release](https://github.com/Klarulor/codex-limit-widget/releases/tag/v1.0.0-beta.14-local) provides a signed APK for ARM64 Android 8+. Grab the APK in **Assets**. This source tree contains recovered Android assembly (Smali), XML resources and the build script. The build downloads the pinned, unmodified [Codex App Server 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) directly from OpenAI's GitHub release and verifies both the archive and executable hashes before packaging it locally.
+**This is an unofficial community project, not an OpenAI product.** The [experimental GitHub release](https://github.com/Klarulor/codex-limit-widget/releases/tag/v1.0.0-beta.15-local) provides a signed APK for ARM64 Android 8+. Grab the APK in **Assets**. This source tree contains recovered Android assembly (Smali), XML resources and the build script. The build downloads the pinned, unmodified [Codex App Server 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) directly from OpenAI's GitHub release and verifies both the archive and executable hashes before packaging it locally.
 
 ## Build your own APK
 
@@ -29,9 +29,19 @@ The result is `dist/Limit-Widget-Local.apk`. Set `NOTICE_ARCHIVE=/absolute/path/
 
 The integration uses the official [App Server auth and rate-limit methods](https://learn.chatgpt.com/docs/app-server#auth-endpoints). No ChatGPT passwords or API keys belong in the widget. Credentials stay in the app's private storage; app backup is disabled. See [Privacy](PRIVACY.md).
 
+## Profiles and comparison widgets
+
+1. Open **Profiles → Add a profile**. Give it a name, for example Plus or Edu, then sign into that account in the official OpenAI browser flow. The browser may already have an account selected; check it before completing the code.
+2. Add one or more widgets through the Android home-screen picker. In **Profiles → Assign profiles to widgets** select an installed widget. It can follow the active profile, stay pinned to one, or switch profiles when tapped.
+3. For several profiles at once, pick **Compare: stacked bars** or **Compare: segmented bars**, then select the profiles. Stacked shows all green 5-hour rows together, followed by all purple weekly rows. On Android 12+, the list can scroll when the launcher supports it. Segmented shows two rows with one equal-width, independently filled segment per profile. No percentages are added together.
+
+Each profile has its own private Codex folder and usage snapshot. There is no fixed number of profiles. Background refresh checks the profiles currently displayed on your widgets; the app can also refresh the current profile manually. Remove a profile to clear its local sign-in and cached limits. That does not delete the OpenAI account. A widget pinned to a removed profile stops showing account data until you assign it again.
+
+**This preview installs separately from beta.14.** Keep the old app if you need it. Start fresh in the new app and sign in to each profile there.
+
 ## Status and licenses
 
-The Android assembly was recovered from the project’s beta.10 test build. For beta.14, the APK signature, package, Android target, resource IDs and embedded upstream executable hash were checked. Sign-in was reported working in an earlier private build; sign-in on a real Android device with this exact release APK was not tested. No Google Play distribution is implied.
+The Android assembly was recovered from the project’s beta.10 test build. For beta.15, the APK signature, package, Android target, resource IDs and embedded upstream executable hash were checked. Sign-in was reported working in an earlier private build; sign-in on a real Android device with this exact release APK was not tested. No Google Play distribution is implied.
 
 Project-owned code is under [MIT](LICENSE). Upstream dependencies keep their own terms. See [third-party notices](THIRD_PARTY_NOTICES.md) and [security reporting](SECURITY.md). Codex, ChatGPT and OpenAI identify the services used, not this project's publisher.
 

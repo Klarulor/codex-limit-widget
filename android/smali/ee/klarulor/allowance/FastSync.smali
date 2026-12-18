@@ -43,7 +43,7 @@
     .locals 1
 
     .line 29
-    invoke-static {p0}, Lee/klarulor/allowance/RefreshJob;->hasSource(Landroid/content/Context;)Z
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->anySource(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -56,7 +56,7 @@
     .line 30
     :cond_0
     :try_start_0
-    invoke-static {p0}, Lee/klarulor/allowance/RefreshJob;->refresh(Landroid/content/Context;)V
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->refreshVisible(Landroid/content/Context;)V
 
     invoke-static {p0}, Lee/klarulor/allowance/Widget;->show(Landroid/content/Context;)V
     :try_end_0

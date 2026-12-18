@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:paddingStart="1dp" android:paddingEnd="1dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+    <ProgressBar android:id="@id/compare_bar" style="@android:style/Widget.ProgressBar.Horizontal" android:layout_height="4dp" android:max="100" android:progressDrawable="@drawable/shortbar"  android:layout_width="match_parent"/>
+    <TextView android:id="@id/compare_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="8sp" android:textColor="@color/ink" android:maxLines="1" android:includeFontPadding="false" android:ellipsize="end"/>
+</LinearLayout>

@@ -344,7 +344,7 @@
     .locals 2
 
     .line 19
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
@@ -847,7 +847,7 @@
     :try_start_0
     new-instance v1, Ljava/io/File;
 
-    invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->codexRoot(Landroid/content/Context;)Ljava/io/File;
 
     move-result-object p0
 
@@ -1671,7 +1671,7 @@
     if-eqz p1, :cond_2
 
     .line 150
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p1
 
@@ -1896,7 +1896,7 @@
     invoke-virtual {v1, v5, v6, v3, v4}, Lee/klarulor/allowance/LocalCodex;->call(Ljava/lang/String;Lorg/json/JSONObject;J)Lorg/json/JSONObject;
 
     .line 166
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 

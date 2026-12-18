@@ -107,4 +107,20 @@
     <public type="string" name="widget_scale" id="0x7f050044" />
     <public type="style" name="AppTheme" id="0x7f060000" />
     <public type="xml" name="widget_info" id="0x7f070000" />
+    <public type="id" name="compare_list" id="0x7f03000e" />
+    <public type="id" name="compare_static" id="0x7f03000f" />
+    <public type="id" name="compare_green" id="0x7f030010" />
+    <public type="id" name="compare_purple" id="0x7f030011" />
+    <public type="id" name="compare_label" id="0x7f030012" />
+    <public type="id" name="compare_bar" id="0x7f030013" />
+    <public type="id" name="compare_percent" id="0x7f030014" />
+    <public type="id" name="compare_empty" id="0x7f030015" />
+    <public type="id" name="compare_toolbar" id="0x7f030016" />
+    <public type="layout" name="widget_compare_stack" id="0x7f040008" />
+    <public type="layout" name="widget_compare_segments" id="0x7f040009" />
+    <public type="layout" name="compare_row_green" id="0x7f04000a" />
+    <public type="layout" name="compare_row_purple" id="0x7f04000b" />
+    <public type="layout" name="compare_heading" id="0x7f04000c" />
+    <public type="layout" name="compare_segment_green" id="0x7f04000d" />
+    <public type="layout" name="compare_segment_purple" id="0x7f04000e" />
 </resources>

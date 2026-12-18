@@ -96,7 +96,7 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
@@ -177,6 +177,15 @@
         }
     .end annotation
 
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->allowed(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :profile_current
+
+    return-void
+
+    :profile_current
     .line 20
     invoke-static {p0}, Lee/klarulor/allowance/LocalCodex;->active(Landroid/content/Context;)Z
 
@@ -190,7 +199,7 @@
 
     .line 21
     :cond_0
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v0
 
@@ -202,7 +211,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v1
 
@@ -327,7 +336,7 @@
     .line 16
     invoke-static {p0}, Lee/klarulor/allowance/RefreshJob;->cancel(Landroid/content/Context;)V
 
-    invoke-static {p0}, Lee/klarulor/allowance/RefreshJob;->hasSource(Landroid/content/Context;)Z
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->anySource(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -523,7 +532,7 @@
 
     .line 38
     :try_start_0
-    invoke-static {p0}, Lee/klarulor/allowance/RefreshJob;->refresh(Landroid/content/Context;)V
+    invoke-static {p0, p1}, Lee/klarulor/allowance/Profiles;->refreshForJob(Landroid/content/Context;Landroid/app/job/JobParameters;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

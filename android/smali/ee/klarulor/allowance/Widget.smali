@@ -233,6 +233,24 @@
 
     move-object/from16 v1, p1
 
+    invoke-static {v0}, Lee/klarulor/allowance/Profiles;->comparisonWidget(Landroid/content/Context;)Z
+
+    move-result v5
+
+    if-eqz v5, :single_profile
+
+    move/from16 v6, p2
+
+    move/from16 v7, p3
+
+    invoke-static {v0, v6, v7}, Lee/klarulor/allowance/ComparisonWidget;->render(Landroid/content/Context;FF)Landroid/widget/RemoteViews;
+
+    move-result-object v5
+
+    return-object v5
+
+    :single_profile
+
     invoke-static/range {p2 .. p3}, Lee/klarulor/allowance/Adaptive;->choose(FF)I
 
     move-result v2
@@ -725,76 +743,12 @@
 
     .line 78
     :cond_14
-    new-instance v1, Landroid/content/Intent;
-
-    const-class v2, Lee/klarulor/allowance/Widget;
-
-    invoke-direct {v1, v0, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    const-string v2, "ee.klarulor.allowance.WIDGET_REFRESH"
-
-    invoke-virtual {v1, v2}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    move-result-object v1
-
-    const/high16 v2, 0xc000000
-
-    const/16 v5, 0x9
-
-    invoke-static {v0, v5, v1, v2}, Landroid/app/PendingIntent;->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
-
-    move-result-object v1
-
-    .line 79
-    new-instance v5, Landroid/content/Intent;
-
-    const-class v6, Lee/klarulor/allowance/Main;
-
-    invoke-direct {v5, v0, v6}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    const/4 v6, 0x0
-
-    invoke-static {v0, v6, v5, v2}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
-
-    move-result-object v2
-
-    .line 80
     move/from16 v5, v20
 
     or-int v5, v5, v13
 
-    if-eqz v5, :cond_15
+    invoke-static {v0, v4, v5}, Lee/klarulor/allowance/Profiles;->decorate(Landroid/content/Context;Landroid/widget/RemoteViews;Z)V
 
-    invoke-static {v0}, Lee/klarulor/allowance/RefreshJob;->hasSource(Landroid/content/Context;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_15
-
-    move-object v2, v1
-
-    :cond_15
-    const v0, 0x7f03000b
-
-    invoke-virtual {v4, v0, v2}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
-
-    .line 81
-    if-nez v5, :cond_16
-
-    const v0, 0x7f050023
-
-    invoke-virtual {v3, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    const v2, 0x7f03000a
-
-    invoke-virtual {v4, v2, v0}, Landroid/widget/RemoteViews;->setContentDescription(ILjava/lang/CharSequence;)V
-
-    invoke-virtual {v4, v2, v1}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
-
-    .line 82
-    :cond_16
     return-object v4
 .end method
 
@@ -970,17 +924,12 @@
 .end method
 
 .method static show(Landroid/content/Context;)V
-    .locals 12
+    .locals 13
 
     .line 33
     invoke-static {p0}, Landroid/appwidget/AppWidgetManager;->getInstance(Landroid/content/Context;)Landroid/appwidget/AppWidgetManager;
 
     move-result-object v0
-
-    .line 34
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->load(Landroid/content/Context;)Lorg/json/JSONObject;
-
-    move-result-object v1
 
     .line 35
     new-instance v2, Landroid/content/ComponentName;
@@ -1002,6 +951,14 @@
 
     aget v5, v2, v4
 
+    invoke-static {p0, v5}, Lee/klarulor/allowance/Profiles;->forWidget(Landroid/content/Context;I)Landroid/content/Context;
+
+    move-result-object v12
+
+    invoke-static {v12}, Lee/klarulor/allowance/Data;->load(Landroid/content/Context;)Lorg/json/JSONObject;
+
+    move-result-object v1
+
     .line 36
     invoke-virtual {v0, v5}, Landroid/appwidget/AppWidgetManager;->getAppWidgetOptions(I)Landroid/os/Bundle;
 
@@ -1009,6 +966,13 @@
     move-result-object v6
 
     .line 38
+    # Send a comparison list only once, not once per launcher size.
+    invoke-static {v12}, Lee/klarulor/allowance/Profiles;->comparisonWidget(Landroid/content/Context;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_2
+
     sget v7, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v8, 0x1f
@@ -1089,7 +1053,7 @@
 
     move-result v11
 
-    invoke-static {p0, v1, v10, v11}, Lee/klarulor/allowance/Widget;->render(Landroid/content/Context;Lorg/json/JSONObject;FF)Landroid/widget/RemoteViews;
+    invoke-static {v12, v1, v10, v11}, Lee/klarulor/allowance/Widget;->render(Landroid/content/Context;Lorg/json/JSONObject;FF)Landroid/widget/RemoteViews;
 
     move-result-object v10
 
@@ -1142,7 +1106,7 @@
 
     int-to-float v6, v6
 
-    invoke-static {p0, v1, v7, v6}, Lee/klarulor/allowance/Widget;->render(Landroid/content/Context;Lorg/json/JSONObject;FF)Landroid/widget/RemoteViews;
+    invoke-static {v12, v1, v7, v6}, Lee/klarulor/allowance/Widget;->render(Landroid/content/Context;Lorg/json/JSONObject;FF)Landroid/widget/RemoteViews;
 
     move-result-object v7
 
@@ -1194,6 +1158,16 @@
 .method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 3
 
+    invoke-static {p1, p2}, Lee/klarulor/allowance/Profiles;->handleCycle(Landroid/content/Context;Landroid/content/Intent;)Z
+
+    move-result v0
+
+    if-eqz v0, :not_profile_switch
+
+    return-void
+
+    :not_profile_switch
+
     .line 14
     const-string v0, "ee.klarulor.allowance.WIDGET_REFRESH"
 
@@ -1213,7 +1187,7 @@
 
     .line 15
     :cond_0
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    invoke-static {p1, p2}, Lee/klarulor/allowance/Profiles;->forRefresh(Landroid/content/Context;Landroid/content/Intent;)Landroid/content/Context;
 
     move-result-object p1
 
@@ -1288,6 +1262,16 @@
 
     .line 95
     invoke-static {p1}, Lee/klarulor/allowance/Widget;->show(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public onDeleted(Landroid/content/Context;[I)V
+    .locals 0
+
+    invoke-static {p1, p2}, Lee/klarulor/allowance/Profiles;->removeWidgets(Landroid/content/Context;[I)V
+
+    invoke-static {p1}, Lee/klarulor/allowance/RefreshJob;->schedule(Landroid/content/Context;)V
 
     return-void
 .end method

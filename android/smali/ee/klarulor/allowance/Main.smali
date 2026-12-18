@@ -204,6 +204,10 @@
 
     move-result-object p1
 
+    invoke-static {p1}, Lee/klarulor/allowance/Profiles;->screen(Landroid/content/Context;)Landroid/content/Context;
+
+    move-result-object p1
+
     invoke-super {p0, p1}, Landroid/app/Activity;->attachBaseContext(Landroid/content/Context;)V
 
     .line 369
@@ -777,7 +781,7 @@
     nop
 
     .line 532
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v2
 
@@ -837,7 +841,7 @@
     .locals 2
 
     .line 543
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v0
 
@@ -1284,7 +1288,7 @@
 
     .line 230
     :try_start_0
-    invoke-virtual {p0}, Lee/klarulor/allowance/Main;->getApplicationContext()Landroid/content/Context;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->scopedApp(Landroid/content/Context;)Landroid/content/Context;
 
     move-result-object v0
 
@@ -1423,7 +1427,7 @@
 
     .line 328
     :try_start_0
-    invoke-virtual {p0}, Lee/klarulor/allowance/Main;->getApplicationContext()Landroid/content/Context;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->scopedApp(Landroid/content/Context;)Landroid/content/Context;
 
     move-result-object v0
 
@@ -2241,7 +2245,7 @@
     .line 445
     iget-object p1, p0, Lee/klarulor/allowance/Main;->url:Landroid/widget/EditText;
 
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v1
 
@@ -2258,7 +2262,7 @@
     .line 446
     iget-object p1, p0, Lee/klarulor/allowance/Main;->key:Landroid/widget/EditText;
 
-    invoke-static {p0}, Lee/klarulor/allowance/Data;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Lee/klarulor/allowance/Profiles;->sourcePrefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v1
 

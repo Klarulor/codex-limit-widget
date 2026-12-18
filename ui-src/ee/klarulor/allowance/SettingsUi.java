@@ -249,7 +249,20 @@ final class SettingsUi {
         add(body, brand, 6);
         add(body, words(s("ui_tagline"), 15, muted, false), 7);
 
-        section(body, "ui_get_started", 25);
+        section(body, "profile_section", 25);
+        LinearLayout profiles = card(body);
+        Button switcher = new Button(a);
+        Button addProfile = new Button(a);
+        Button manageProfiles = new Button(a);
+        Button widgetProfiles = new Button(a);
+        new ProfilesUi(a).bind(switcher, addProfile, manageProfiles, widgetProfiles);
+        button(profiles, switcher, true, 0);
+        button(profiles, addProfile, false, 6);
+        button(profiles, manageProfiles, false, 6);
+        button(profiles, widgetProfiles, false, 6);
+        add(profiles, words(s("profile_help"), 13, muted, false), 7);
+
+        section(body, "ui_get_started", 22);
         LinearLayout guide = card(body);
         if (a.localLogin != null) {
             step(guide, 1, "ui_sign_in", "ui_sign_in_detail", a.localState, a.localLogin, true);

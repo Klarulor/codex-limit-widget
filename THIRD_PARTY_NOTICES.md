@@ -2,7 +2,7 @@
 
 The [MIT license](LICENSE) applies to original project files only.
 
-The beta.11 through beta.14 APKs includes the unmodified Codex App Server 0.179.0 for Linux
+The beta.11 through beta.15 APKs includes the unmodified Codex App Server 0.179.0 for Linux
 AArch64 musl. The executable was verified against the [official release](https://github.com/openai/codex/releases/tag/rust-v0.179.0).
 See [upstream source](https://github.com/openai/codex/tree/rust-v0.179.0),
 [Apache-2.0](android/assets/licenses/Codex-Apache-2.0.txt), and
