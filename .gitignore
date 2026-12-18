@@ -1,0 +1,10 @@
+/dist/
+/android/build/
+/android/dist/
+*.apk
+*.jar
+*.jks
+*.p12
+*.keystore
+.env
+auth.json

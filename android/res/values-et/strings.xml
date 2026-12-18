@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_widget">Lisa vidin</string>
+    <string name="app_name">Limit Widget Local</string>
+    <string name="app_title">Limit Widget Local</string>
+    <string name="checking">Kontrollin allikat…</string>
+    <string name="computer_snapshot">Hetkeseis arvutist</string>
+    <string name="configure_first">Seadista kõigepealt HTTPS-allikas</string>
+    <string name="disconnect">Eemalda allikas</string>
+    <string name="endpoint_error">Sisesta HTTPS-aadress ja vähemalt 20 märgiga pääsutunnus</string>
+    <string name="endpoint_hint">https://sinu-server/usage</string>
+    <string name="expired">Periood lõppes · värskenda</string>
+    <string name="fast_running">Kiirvärskendus iga %1$d min järel</string>
+    <string name="fast_start">Käivita kiirsünkroonimine (teavitusega)</string>
+    <string name="fast_stop">Peata kiirsünkroonimine</string>
+    <string name="fast_unavailable">Android ei käivitanud kiirsünkroonimist</string>
+    <string name="five_hours">5 tundi</string>
+    <string name="import_snapshot">Impordi hetkeseis</string>
+    <string name="language">Keel</string>
+    <string name="local_active">Allikas: kohalik Codex. Seanss jääb seadmesse.</string>
+    <string name="local_code">"Sisesta ühekordne kood OpenAI lehel:
+
+%1$s
+
+Ära jaga seda kellegagi."</string>
+    <string name="local_connecting">Seadmekoodi päring…</string>
+    <string name="local_failed">Kohalik Codex ei saanud päringut lõpule viia.</string>
+    <string name="local_first_signout">Serveri kasutamiseks logi esmalt kohalikust Codexist välja.</string>
+    <string name="local_hint">Limiitide nägemiseks logi üks kord sisse. Eraldi serverit pole vaja.</string>
+    <string name="local_open">Ava OpenAI sisselogimine</string>
+    <string name="local_signin">Logi sisse ChatGPTga</string>
+    <string name="local_signout">Logi kohalikust Codexist välja</string>
+    <string name="local_title">Kohalik Codex (beeta)</string>
+    <string name="minutes">%1$d min</string>
+    <string name="no_reset_time">Uuenemise aeg teadmata</string>
+    <string name="no_snapshot">Andmed puuduvad</string>
+    <string name="open_picker">Ava avakuval vidinate valik</string>
+    <string name="open_usage">Ava ChatGPT → Usage</string>
+    <string name="paste_json">Kleebi export_usage.py JSON</string>
+    <string name="refresh_error">Allikas pole saadaval või andmed on vigased</string>
+    <string name="refresh_interval">Värskenduse intervall</string>
+    <string name="refresh_now">Värskenda kohe</string>
+    <string name="resets_at">Uueneb %1$s</string>
+    <string name="resets_count">Lähtestusi: %1$s</string>
+    <string name="resets_empty">Lähtestusi: —</string>
+    <string name="save_sync">Salvesta allikas ja värskenda</string>
+    <string name="shape_circle">Ümar siluett</string>
+    <string name="shape_clear">Taustata</string>
+    <string name="shape_pill">Kapsel</string>
+    <string name="shape_soft">Pehmed nurgad</string>
+    <string name="shape_square">Sirged nurgad</string>
+    <string name="shape_standard">Ümarate nurkadega kaart</string>
+    <string name="snapshot_at">Seis · %1$s</string>
+    <string name="snapshot_error">Import nurjus. Kontrolli JSON-i ja kuupäeva.</string>
+    <string name="snapshot_ok">Hetkeseis uuendatud</string>
+    <string name="snapshot_tallinn">Seis: %1$s · Tallinn</string>
+    <string name="stale">Aegunud · %1$s</string>
+    <string name="sync_hint">1–10 min: kui rakendus on avatud. Taustal värskendamiseks käivita kiirsünkroonimine.</string>
+    <string name="sync_https">Automaatne värskendus oma HTTPS-serverist</string>
+    <string name="sync_off">Automaatne värskendus on väljas</string>
+    <string name="sync_period">Umbes iga 30 minuti järel. Android võib taustavärskendust edasi lükata.</string>
+    <string name="token_hint">Vidina eraldi pääsutunnus</string>
+    <string name="updated">Andmed uuendatud</string>
+    <string name="week">Nädal</string>
+    <string name="widget_shape">Vidina kuju</string>
+    <string name="scale_default">Taasta</string>
+    <string name="scale_help">Määra teksti suuruse piirid. Väikeses lahtris võib tekst olla väiksem. Vidina enda suurust muuda avakuval.</string>
+    <string name="scale_max">Maksimum · %1$d%%</string>
+    <string name="scale_min">Miinimum · %1$d%%</string>
+    <string name="scale_range">Teksti suurus · %1$d%%–%2$d%%</string>
+    <string name="settings_advanced">Täpsemalt: server ja käsitsi importimine</string>
+    <string name="settings_general">Üldine</string>
+    <string name="settings_updates">Uuendused</string>
+    <string name="widget_appearance">Vidina välimus</string>
+    <string name="widget_scale">Teksti suurus</string>
+</resources>

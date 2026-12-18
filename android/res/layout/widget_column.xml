@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/card" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:padding="6.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="10.0sp" android:textColor="@color/ink" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="CODEX" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/mint" android:gravity="center" android:id="@id/refresh" android:layout_width="23.0dip" android:layout_height="23.0dip" android:text="↻" android:includeFontPadding="false" android:contentDescription="@string/refresh_now" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/ink" android:ellipsize="end" android:id="@id/aname" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/five_hours" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/mint" android:ellipsize="end" android:id="@id/apct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:maxLines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/abar" android:layout_width="fill_parent" android:layout_height="5.0dip" android:layout_marginTop="4.0dip" android:max="100" android:progressDrawable="@drawable/shortbar" style="@android:style/Widget.ProgressBar.Horizontal" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/sub" android:ellipsize="end" android:id="@id/atime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_reset_time" android:maxLines="1" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/ink" android:ellipsize="end" android:id="@id/bname" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/week" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/violet" android:ellipsize="end" android:id="@id/bpct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:maxLines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ProgressBar android:id="@id/bbar" android:layout_width="fill_parent" android:layout_height="5.0dip" android:layout_marginTop="4.0dip" android:max="100" android:progressDrawable="@drawable/longbar" style="@android:style/Widget.ProgressBar.Horizontal" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/sub" android:ellipsize="end" android:id="@id/btime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_reset_time" android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="9.0sp" android:textColor="@color/sub" android:ellipsize="end" android:id="@id/bank" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/resets_empty" android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="9.0sp" android:textColor="@color/sub" android:ellipsize="end" android:id="@id/status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_snapshot" android:maxLines="1" android:includeFontPadding="false" />
+    </LinearLayout>
+</FrameLayout>

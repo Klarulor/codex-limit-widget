@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_widget">Додати віджет</string>
+    <string name="app_name">Limit Widget Local</string>
+    <string name="app_title">Limit Widget Local</string>
+    <string name="checking">Перевіряю джерело…</string>
+    <string name="computer_snapshot">Знімок із комп’ютера</string>
+    <string name="configure_first">Спочатку налаштуй HTTPS-джерело</string>
+    <string name="disconnect">Від’єднати джерело</string>
+    <string name="endpoint_error">Введи HTTPS-адресу й окремий токен від 20 символів</string>
+    <string name="endpoint_hint">https://твій-сервер/usage</string>
+    <string name="expired">Період минув · онови</string>
+    <string name="fast_running">Швидке оновлення: кожні %1$d хв</string>
+    <string name="fast_start">Увімкнути швидку синхронізацію (зі сповіщенням)</string>
+    <string name="fast_stop">Зупинити швидку синхронізацію</string>
+    <string name="fast_unavailable">Android не запустив швидку синхронізацію</string>
+    <string name="five_hours">5 годин</string>
+    <string name="import_snapshot">Імпортувати знімок</string>
+    <string name="language">Мова</string>
+    <string name="local_active">Джерело: локальний Codex. Сеанс зберігається на пристрої.</string>
+    <string name="local_code">"Введи одноразовий код на сторінці OpenAI:
+
+%1$s
+
+Нікому його не надсилай."</string>
+    <string name="local_connecting">Запитую код пристрою…</string>
+    <string name="local_failed">Локальний Codex не зміг виконати запит.</string>
+    <string name="local_first_signout">Щоб перейти на сервер, спочатку вийди з локального Codex.</string>
+    <string name="local_hint">Увійди один раз, щоб отримувати ліміти від OpenAI. Сервер не потрібен.</string>
+    <string name="local_open">Відкрити вхід OpenAI</string>
+    <string name="local_signin">Увійти через ChatGPT</string>
+    <string name="local_signout">Вийти з локального Codex</string>
+    <string name="local_title">Локальний Codex (бета)</string>
+    <string name="minutes">%1$d хв</string>
+    <string name="no_reset_time">Час скидання невідомий</string>
+    <string name="no_snapshot">Знімка ще немає</string>
+    <string name="open_picker">Відкрий список віджетів на головному екрані</string>
+    <string name="open_usage">Відкрити ChatGPT → Usage</string>
+    <string name="paste_json">Встав JSON із export_usage.py</string>
+    <string name="refresh_error">Джерело недоступне або знімок некоректний</string>
+    <string name="refresh_interval">Інтервал оновлення</string>
+    <string name="refresh_now">Оновити зараз</string>
+    <string name="resets_at">Скидання %1$s</string>
+    <string name="resets_count">Скидання: %1$s</string>
+    <string name="resets_empty">Скидання: —</string>
+    <string name="save_sync">Зберегти джерело й оновити</string>
+    <string name="shape_circle">Круглий силует</string>
+    <string name="shape_clear">Без фону</string>
+    <string name="shape_pill">Капсула</string>
+    <string name="shape_soft">М’які кути</string>
+    <string name="shape_square">Прямі кути</string>
+    <string name="shape_standard">Заокруглена картка</string>
+    <string name="snapshot_at">Знімок · %1$s</string>
+    <string name="snapshot_error">Не вдалося імпортувати. Перевір JSON і дату знімка.</string>
+    <string name="snapshot_ok">Знімок оновлено</string>
+    <string name="snapshot_tallinn">Знімок: %1$s · Таллінн</string>
+    <string name="stale">Застаріло · %1$s</string>
+    <string name="sync_hint">1–10 хв: поки застосунок відкритий. Для фонових оновлень увімкни швидку синхронізацію.</string>
+    <string name="sync_https">Автооновлення через власний HTTPS</string>
+    <string name="sync_off">Автооновлення вимкнено</string>
+    <string name="sync_period">Приблизно кожні 30 хвилин. Android може затримувати фонове оновлення.</string>
+    <string name="token_hint">Окремий токен для віджета</string>
+    <string name="updated">Дані оновлено</string>
+    <string name="week">Тиждень</string>
+    <string name="widget_shape">Форма віджета</string>
+    <string name="scale_default">Скинути</string>
+    <string name="scale_help">Задай межі масштабу тексту. У малій клітинці він може зменшитися. Розмір самого віджета змінюється на головному екрані.</string>
+    <string name="scale_max">Максимум · %1$d%%</string>
+    <string name="scale_min">Мінімум · %1$d%%</string>
+    <string name="scale_range">Розмір тексту · %1$d%%–%2$d%%</string>
+    <string name="settings_advanced">Додатково: сервер і ручний імпорт</string>
+    <string name="settings_general">Загальні</string>
+    <string name="settings_updates">Оновлення</string>
+    <string name="widget_appearance">Вигляд віджета</string>
+    <string name="widget_scale">Розмір тексту</string>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_widget">Добавить виджет</string>
+    <string name="app_name">Limit Widget Local</string>
+    <string name="app_title">Limit Widget Local</string>
+    <string name="checking">Проверяю источник…</string>
+    <string name="computer_snapshot">Снимок с компьютера</string>
+    <string name="configure_first">Сначала настрой HTTPS-источник</string>
+    <string name="disconnect">Отключить источник</string>
+    <string name="endpoint_error">Введи HTTPS-адрес и отдельный токен от 20 символов</string>
+    <string name="endpoint_hint">https://твой-адрес/usage</string>
+    <string name="expired">Окно истекло · обнови</string>
+    <string name="fast_running">Быстрое обновление: каждые %1$d мин</string>
+    <string name="fast_start">Включить быструю синхронизацию (с уведомлением)</string>
+    <string name="fast_stop">Остановить быструю синхронизацию</string>
+    <string name="fast_unavailable">Android не запустил быструю синхронизацию</string>
+    <string name="five_hours">5 часов</string>
+    <string name="import_snapshot">Импортировать снимок</string>
+    <string name="language">Язык</string>
+    <string name="local_active">Источник: локальный Codex. Сессия остаётся на устройстве.</string>
+    <string name="local_code">"Введи одноразовый код на странице OpenAI:
+
+%1$s
+
+Никому его не отправляй."</string>
+    <string name="local_connecting">Запрашиваю код устройства…</string>
+    <string name="local_failed">Локальный Codex не смог выполнить запрос.</string>
+    <string name="local_first_signout">Чтобы перейти на сервер, сначала выйди из локального Codex.</string>
+    <string name="local_hint">Войди один раз, чтобы получать лимиты напрямую от OpenAI. Сервер не нужен.</string>
+    <string name="local_open">Открыть вход OpenAI</string>
+    <string name="local_signin">Войти через ChatGPT</string>
+    <string name="local_signout">Выйти из локального Codex</string>
+    <string name="local_title">Локальный Codex (бета)</string>
+    <string name="minutes">%1$d мин</string>
+    <string name="no_reset_time">Время сброса неизвестно</string>
+    <string name="no_snapshot">Нет снимка</string>
+    <string name="open_picker">Открой список виджетов на главном экране</string>
+    <string name="open_usage">Открыть ChatGPT → Usage</string>
+    <string name="paste_json">Вставь JSON из export_usage.py</string>
+    <string name="refresh_error">Источник недоступен или снимок недействителен</string>
+    <string name="refresh_interval">Интервал обновления</string>
+    <string name="refresh_now">Обновить сейчас</string>
+    <string name="resets_at">Сброс %1$s</string>
+    <string name="resets_count">Сбросы: %1$s</string>
+    <string name="resets_empty">Сбросы: —</string>
+    <string name="save_sync">Сохранить источник и обновить</string>
+    <string name="shape_circle">Круглый силуэт</string>
+    <string name="shape_clear">Без фона</string>
+    <string name="shape_pill">Капсула</string>
+    <string name="shape_soft">Мягкие углы</string>
+    <string name="shape_square">Прямые углы</string>
+    <string name="shape_standard">Скруглённая карточка</string>
+    <string name="snapshot_at">Снимок · %1$s</string>
+    <string name="snapshot_error">Не удалось импортировать. Проверь JSON и дату снимка.</string>
+    <string name="snapshot_ok">Снимок обновлён</string>
+    <string name="snapshot_tallinn">Снимок: %1$s · Таллин</string>
+    <string name="stale">Устарело · %1$s</string>
+    <string name="sync_hint">1–10 мин: пока приложение открыто. Для фоновых обновлений включи быструю синхронизацию.</string>
+    <string name="sync_https">Автообновление через свой HTTPS</string>
+    <string name="sync_off">Автообновление выключено</string>
+    <string name="sync_period">Примерно каждые 30 минут. Android может задерживать запуск в фоне.</string>
+    <string name="token_hint">Отдельный токен для виджета</string>
+    <string name="updated">Данные обновлены</string>
+    <string name="week">Неделя</string>
+    <string name="widget_shape">Форма виджета</string>
+    <string name="scale_default">Сбросить</string>
+    <string name="scale_help">Укажи минимальный и максимальный масштаб текста. В маленькой ячейке он может уменьшиться, чтобы поместиться. Размер самого виджета меняется на домашнем экране.</string>
+    <string name="scale_max">Максимум · %1$d%%</string>
+    <string name="scale_min">Минимум · %1$d%%</string>
+    <string name="scale_range">Размер текста · %1$d%%–%2$d%%</string>
+    <string name="settings_advanced">Дополнительно: сервер и ручной импорт</string>
+    <string name="settings_general">Общие</string>
+    <string name="settings_updates">Обновления</string>
+    <string name="widget_appearance">Внешний вид виджета</string>
+    <string name="widget_scale">Размер текста</string>
+</resources>

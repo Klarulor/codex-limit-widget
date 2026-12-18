@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_widget">Add widget</string>
+    <string name="app_name">Limit Widget Local</string>
+    <string name="app_title">Limit Widget Local</string>
+    <string name="checking">Checking source…</string>
+    <string name="computer_snapshot">Snapshot from your computer</string>
+    <string name="configure_first">Set your HTTPS source first</string>
+    <string name="disconnect">Disconnect source</string>
+    <string name="endpoint_error">Use an HTTPS URL and a separate token of 20+ characters</string>
+    <string name="endpoint_hint">https://your-server/usage</string>
+    <string name="expired">Window ended · refresh</string>
+    <string name="fast_running">Fast refresh: every %1$d min</string>
+    <string name="fast_start">Start fast sync (notification)</string>
+    <string name="fast_stop">Stop fast sync</string>
+    <string name="fast_unavailable">Android did not start fast sync</string>
+    <string name="five_hours">5 hours</string>
+    <string name="import_snapshot">Import snapshot</string>
+    <string name="language">Language</string>
+    <string name="local_active">Source: local Codex. The session stays on this device.</string>
+    <string name="local_code">"Enter this one-time code on the OpenAI page:
+
+%1$s
+
+Do not send it to anyone."</string>
+    <string name="local_connecting">Requesting a device code…</string>
+    <string name="local_failed">Local Codex could not complete the request.</string>
+    <string name="local_first_signout">Sign out of local Codex before switching to a server.</string>
+    <string name="local_hint">Sign in once to fetch limits directly from OpenAI. No server required.</string>
+    <string name="local_open">Open OpenAI sign-in</string>
+    <string name="local_signin">Sign in with ChatGPT</string>
+    <string name="local_signout">Sign out of local Codex</string>
+    <string name="local_title">Local Codex (beta)</string>
+    <string name="minutes">%1$d min</string>
+    <string name="no_reset_time">Reset time unknown</string>
+    <string name="no_snapshot">No snapshot yet</string>
+    <string name="open_picker">Open the widget picker on your home screen</string>
+    <string name="open_usage">Open ChatGPT → Usage</string>
+    <string name="paste_json">Paste JSON from export_usage.py</string>
+    <string name="refresh_error">Source unavailable or snapshot invalid</string>
+    <string name="refresh_interval">Refresh interval</string>
+    <string name="refresh_now">Refresh now</string>
+    <string name="resets_at">Resets %1$s</string>
+    <string name="resets_count">Resets: %1$s</string>
+    <string name="resets_empty">Resets: —</string>
+    <string name="save_sync">Save source and refresh</string>
+    <string name="shape_circle">Round silhouette</string>
+    <string name="shape_clear">No background</string>
+    <string name="shape_pill">Pill</string>
+    <string name="shape_soft">Soft corners</string>
+    <string name="shape_square">Square corners</string>
+    <string name="shape_standard">Rounded card</string>
+    <string name="snapshot_at">Snapshot · %1$s</string>
+    <string name="snapshot_error">Import failed. Check the JSON and its date.</string>
+    <string name="snapshot_ok">Snapshot updated</string>
+    <string name="snapshot_tallinn">Snapshot: %1$s · Tallinn</string>
+    <string name="stale">Outdated · %1$s</string>
+    <string name="sync_hint">1–10 min: while the app is open. To keep syncing in the background, start fast sync.</string>
+    <string name="sync_https">Auto-refresh through your HTTPS server</string>
+    <string name="sync_off">Auto-refresh disabled</string>
+    <string name="sync_period">About every 30 minutes. Android may delay background refresh.</string>
+    <string name="token_hint">Separate widget token</string>
+    <string name="updated">Data updated</string>
+    <string name="week">Weekly</string>
+    <string name="widget_shape">Widget shape</string>
+    <string name="scale_default">Reset</string>
+    <string name="scale_help">Set how small or large widget text can get. In a tight cell it may shrink to fit. Resize the widget itself on your Home screen.</string>
+    <string name="scale_max">Maximum · %1$d%%</string>
+    <string name="scale_min">Minimum · %1$d%%</string>
+    <string name="scale_range">Text size · %1$d%%–%2$d%%</string>
+    <string name="settings_advanced">Advanced: server and manual import</string>
+    <string name="settings_general">General</string>
+    <string name="settings_updates">Updates</string>
+    <string name="widget_appearance">Widget appearance</string>
+    <string name="widget_scale">Text size</string>
+</resources>

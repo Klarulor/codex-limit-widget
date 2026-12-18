@@ -1,0 +1,15 @@
+Limit Widget Local personal test build.
+Embedded App Server: https://github.com/openai/codex/releases/tag/rust-v0.179.0
+Codex corresponding revision: https://github.com/openai/codex/tree/rust-v0.179.0
+Nucleo 4253de9faabb4e5c6d81d946a5e35a90f87347ee:
+https://github.com/helix-editor/nucleo/tree/4253de9faabb4e5c6d81d946a5e35a90f87347ee
+Symphonia exact upstream source archives:
+https://static.crates.io/crates/symphonia-bundle-mp3/symphonia-bundle-mp3-0.6.0.crate
+https://static.crates.io/crates/symphonia-common/symphonia-common-0.6.0.crate
+https://static.crates.io/crates/symphonia-core/symphonia-core-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-isomp4/symphonia-format-isomp4-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-mkv/symphonia-format-mkv-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-ogg/symphonia-format-ogg-0.6.0.crate
+https://static.crates.io/crates/symphonia-format-riff/symphonia-format-riff-0.6.0.crate
+https://static.crates.io/crates/symphonia-metadata/symphonia-metadata-0.6.0.crate
+Inventory is partial. Do not treat this private build as an approved redistribution package.

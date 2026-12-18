@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_widget">Lisää pienoisohjelma</string>
+    <string name="app_name">Limit Widget Local</string>
+    <string name="app_title">Limit Widget Local</string>
+    <string name="checking">Tarkistetaan lähdettä…</string>
+    <string name="computer_snapshot">Tilannekuva tietokoneelta</string>
+    <string name="configure_first">Määritä ensin HTTPS-lähde</string>
+    <string name="disconnect">Katkaise yhteys lähteeseen</string>
+    <string name="endpoint_error">Anna HTTPS-osoite ja vähintään 20 merkin erillinen tunnus</string>
+    <string name="endpoint_hint">https://oma-palvelin/usage</string>
+    <string name="expired">Jakso päättyi · päivitä</string>
+    <string name="fast_running">Pikapäivitys %1$d minuutin välein</string>
+    <string name="fast_start">Käynnistä pikasynkronointi (ilmoitus)</string>
+    <string name="fast_stop">Pysäytä pikasynkronointi</string>
+    <string name="fast_unavailable">Android ei käynnistänyt pikasynkronointia</string>
+    <string name="five_hours">5 tuntia</string>
+    <string name="import_snapshot">Tuo tilannekuva</string>
+    <string name="language">Kieli</string>
+    <string name="local_active">Lähde: paikallinen Codex. Istunto säilyy laitteella.</string>
+    <string name="local_code">"Syötä kertakoodi OpenAI:n sivulla:
+
+%1$s
+
+Älä jaa koodia kenellekään."</string>
+    <string name="local_connecting">Pyydetään laitekoodia…</string>
+    <string name="local_failed">Paikallinen Codex ei voinut suorittaa pyyntöä.</string>
+    <string name="local_first_signout">Kirjaudu ensin ulos paikallisesta Codexista, jos haluat käyttää palvelinta.</string>
+    <string name="local_hint">Kirjaudu kerran, niin saat käyttörajat suoraan OpenAI:lta. Palvelinta ei tarvita.</string>
+    <string name="local_open">Avaa OpenAI-kirjautuminen</string>
+    <string name="local_signin">Kirjaudu ChatGPT:llä</string>
+    <string name="local_signout">Kirjaudu ulos paikallisesta Codexista</string>
+    <string name="local_title">Paikallinen Codex (beta)</string>
+    <string name="minutes">%1$d min</string>
+    <string name="no_reset_time">Nollausaika ei tiedossa</string>
+    <string name="no_snapshot">Ei tilannekuvaa</string>
+    <string name="open_picker">Avaa aloitusnäytön pienoisohjelmavalikko</string>
+    <string name="open_usage">Avaa ChatGPT → Usage</string>
+    <string name="paste_json">Liitä export_usage.py:n JSON</string>
+    <string name="refresh_error">Lähde ei ole käytettävissä tai tilannekuva on virheellinen</string>
+    <string name="refresh_interval">Päivitysväli</string>
+    <string name="refresh_now">Päivitä nyt</string>
+    <string name="resets_at">Nollaus %1$s</string>
+    <string name="resets_count">Nollauksia: %1$s</string>
+    <string name="resets_empty">Nollauksia: —</string>
+    <string name="save_sync">Tallenna lähde ja päivitä</string>
+    <string name="shape_circle">Pyöreä siluetti</string>
+    <string name="shape_clear">Ei taustaa</string>
+    <string name="shape_pill">Kapseli</string>
+    <string name="shape_soft">Pehmeät kulmat</string>
+    <string name="shape_square">Suorat kulmat</string>
+    <string name="shape_standard">Pyöristetty kortti</string>
+    <string name="snapshot_at">Tilanne · %1$s</string>
+    <string name="snapshot_error">Tuonti epäonnistui. Tarkista JSON ja päivämäärä.</string>
+    <string name="snapshot_ok">Tilannekuva päivitetty</string>
+    <string name="snapshot_tallinn">Tilanne: %1$s · Tallinna</string>
+    <string name="stale">Vanhentunut · %1$s</string>
+    <string name="sync_hint">1–10 min: sovelluksen ollessa auki. Käynnistä pikasynkronointi taustapäivityksiä varten.</string>
+    <string name="sync_https">Automaattinen päivitys omalta HTTPS-palvelimelta</string>
+    <string name="sync_off">Automaattinen päivitys poistettu käytöstä</string>
+    <string name="sync_period">Noin 30 minuutin välein. Android voi viivästyttää taustapäivitystä.</string>
+    <string name="token_hint">Erillinen pienoisohjelman tunnus</string>
+    <string name="updated">Tiedot päivitetty</string>
+    <string name="week">Viikko</string>
+    <string name="widget_shape">Pienoisohjelman muoto</string>
+    <string name="scale_default">Palauta</string>
+    <string name="scale_help">Aseta tekstin kokorajat. Pienessä ruudussa teksti voi pienentyä. Muuta itse widgetin kokoa aloitusnäytössä.</string>
+    <string name="scale_max">Maksimi · %1$d%%</string>
+    <string name="scale_min">Minimi · %1$d%%</string>
+    <string name="scale_range">Tekstin koko · %1$d%%–%2$d%%</string>
+    <string name="settings_advanced">Lisäasetukset: palvelin ja manuaalinen tuonti</string>
+    <string name="settings_general">Yleiset</string>
+    <string name="settings_updates">Päivitykset</string>
+    <string name="widget_appearance">Widgetin ulkoasu</string>
+    <string name="widget_scale">Tekstin koko</string>
+</resources>

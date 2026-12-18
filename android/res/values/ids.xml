@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="abar" />
+    <item type="id" name="aname" />
+    <item type="id" name="apct" />
+    <item type="id" name="atime" />
+    <item type="id" name="background" />
+    <item type="id" name="bank" />
+    <item type="id" name="bbar" />
+    <item type="id" name="bname" />
+    <item type="id" name="bpct" />
+    <item type="id" name="btime" />
+    <item type="id" name="refresh" />
+    <item type="id" name="root" />
+    <item type="id" name="status" />
+    <item type="id" name="title" />
+</resources>
